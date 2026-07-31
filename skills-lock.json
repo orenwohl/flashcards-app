@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "skills": {
+    "prisma-next": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next/SKILL.md",
+      "computedHash": "b52ac75c388fa0ab956e045d657871f2ee0556beda1529c0fb24c34b8abba431"
+    },
+    "prisma-next-build": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-build/SKILL.md",
+      "computedHash": "ec2baef8672ab09f20fc7dd55441e3fbacba7ca3efdfedf948fb306029447f6f"
+    },
+    "prisma-next-contract": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-contract/SKILL.md",
+      "computedHash": "8aa5f1956fa260a37dcba094b81396602cd116f121e7b10d5189af13cf7008e6"
+    },
+    "prisma-next-debug": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-debug/SKILL.md",
+      "computedHash": "aa0d639c7e0d23bd32dcca74b07aed799f0f2604c1d4398877c87d0b342f5526"
+    },
+    "prisma-next-feedback": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-feedback/SKILL.md",
+      "computedHash": "8c0b3fd53fa3fb67cafb682b6b5b3de735e12c2ca6af6ad49c7380c8e181c66a"
+    },
+    "prisma-next-migration-review": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-migration-review/SKILL.md",
+      "computedHash": "a87defe199e451b87e86c0ff72aeed6b79f0f2c0ceabbe69678245f0e749e21f"
+    },
+    "prisma-next-migrations": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-migrations/SKILL.md",
+      "computedHash": "38cbcb36eefce1ff346d2dac1feed1fb15e3e22d81583860d554f59a39342009"
+    },
+    "prisma-next-queries": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-queries/SKILL.md",
+      "computedHash": "08da4627934d487158a302fcd6c9f4375b0cd62bc184b0645d461dd5a9f31a4b"
+    },
+    "prisma-next-quickstart": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-quickstart/SKILL.md",
+      "computedHash": "7bb9b73a9a63fecd2c831ef079214f7dc2ff3991dd91b7859672ace1321935ea"
+    },
+    "prisma-next-runtime": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-runtime/SKILL.md",
+      "computedHash": "5ab4c5abc8de728e5622f56903a5d1a1bab20e10dddddbad33e1c8104e949a18"
+    },
+    "prisma-next-supabase": {
+      "source": "prisma/prisma-next",
+      "ref": "v0.16.0",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-next-supabase/SKILL.md",
+      "computedHash": "09eb285c276c6fd982ad8982f01a90547407d0dee9fb710e05201d8d6d3c70ec"
+    },
+    "shadcn": {
+      "source": "shadcn/ui",
+      "sourceType": "github",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "computedHash": "f99ef49d9909d380ca683ceb8dc8c25775c20ee38140112c394e037d8c11ee18"
+    }
+  }
+}
