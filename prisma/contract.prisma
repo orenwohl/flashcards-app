@@ -1,1 +1,39 @@
-// use prisma-next
+model Tier {
+  id        Int     @id @default(autoincrement())
+  name      String  @unique
+  sortOrder Int     @unique
+}
+
+model Level {
+  id        Int    @id @default(autoincrement())
+  name      String
+  color     String
+  sortOrder Int
+  tierId    Int
+  tier      Tier   @relation(fields: [tierId], references: [id], onDelete: Cascade)
+
+  @@unique([tierId, name])
+  @@unique([tierId, sortOrder])
+  @@index([tierId])
+}
+
+model Pack {
+  id        Int     @id @default(autoincrement())
+  name      String? // null = the level's single content set; "Pack N" otherwise
+  sortOrder Int
+  levelId   Int
+  level     Level   @relation(fields: [levelId], references: [id], onDelete: Cascade)
+
+  @@unique([levelId, sortOrder])
+  @@index([levelId])
+}
+
+model Card {
+  id      Int    @id @default(autoincrement())
+  hebrew  String
+  english String
+  packId  Int
+  pack    Pack   @relation(fields: [packId], references: [id], onDelete: Cascade)
+
+  @@index([packId])
+}

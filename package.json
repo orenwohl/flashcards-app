@@ -12,6 +12,7 @@
     "start": "next start",
     "lint": "eslint",
     "contract:emit": "prisma-next contract emit",
+    "db:seed": "node seed/index.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },
