@@ -11,7 +11,7 @@ const NIQQUD = /[ְ-ׇּׁׂ]/;
 /** Every leaf the taxonomy implies: level name + 1-based type (null when single pack). */
 function expectedLeaves(): Array<{ level: string; type: number | null }> {
   return TAXONOMY.flatMap((tier) =>
-    tier.levels.flatMap((level) =>
+    tier.levels.flatMap((level): Array<{ level: string; type: number | null }> =>
       level.packCount === 1
         ? [{ level: level.name, type: null }]
         : Array.from({ length: level.packCount }, (_, i) => ({
