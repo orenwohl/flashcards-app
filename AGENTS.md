@@ -22,6 +22,8 @@ The API follows a strict layered architecture — see @docs/api-architecture.md:
 routes (`src/app/api/**/route.ts`) are thin entry points only; business logic in
 `src/services/`; all database access in `src/repositories/`; Zod validation in
 `src/validators/`. `prisma/` and `migrations/` stay at the repo root.
+Tests (Vitest) live in a `__tests__/` folder beside the module under test
+(e.g. `src/lib/__tests__/shuffle.test.ts`) — not as sibling `.test.ts` files.
 
 # Design
 
