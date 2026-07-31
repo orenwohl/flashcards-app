@@ -5,7 +5,7 @@ studying Hebrew vocabulary with flashcards. Pick a Tier, a Level, and (where
 the curriculum has one) a Type, then flip through a deck of ~10 Hebrew↔English
 cards with **Next** and **Shuffle**.
 
-**Live demo:** _deploy URL added at submission_
+**Live demo:** https://flashcards-app-indol.vercel.app
 
 **Stack:** Next.js 16 (App Router) · Tailwind CSS 4 · Prisma Next ·
 Neon Postgres · shadcn/base-ui · Vitest · deployed on Vercel (Hobby).
@@ -118,7 +118,8 @@ workaround.
 ## Design decisions
 
 - **Tokens from the design bible** (`docs/design-bible.md`), not the live
-  site: warm off-white `#F2F1EC` surfaces (never pure white), charcoal
+  site: a warm off-white `#F2F1EC` page field (white reserved for raised
+  surfaces like cards, per the bible's "clean fields" allowance), charcoal
   `#373230` text, brand yellow `#F9E24C` used strictly as an accent — primary
   CTA, the headline's marker highlight, level-color dots — never as
   background wallpaper.
@@ -226,9 +227,9 @@ covers the logic that actually branches.
 
 AI tools were used where the brief encourages them. The vocabulary
 (~230 Hebrew↔English pairs across 23 packs) was generated offline with an AI
-assistant per the brief's prescribed workflow, with niqqud, then reviewed by
-hand — a couple of off glosses (Turquoise-level slang) were caught and fixed
-in that review — and its structure (leaf coverage, pair counts, niqqud
+assistant per the brief's prescribed workflow, with niqqud, then spot-checked
+— several off glosses and niqqud slips were caught and fixed across review
+passes — and its structure (leaf coverage, pair counts, niqqud
 presence, no duplicates) is enforced by automated tests rather than trusted
 on inspection alone. AI assisted development elsewhere too; every design and
 architecture decision in this document was made deliberately and is owned by
