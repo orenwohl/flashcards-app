@@ -3,7 +3,6 @@ import { db } from '../prisma/db.ts';
 import { VOCABULARY } from './data.ts';
 import { TAXONOMY } from './taxonomy.ts';
 
-/** Key for looking up a vocabulary entry by leaf. */
 function leafKey(level: string, type: number | null): string {
   return `${level}|${type ?? ''}`;
 }

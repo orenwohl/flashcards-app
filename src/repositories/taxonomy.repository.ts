@@ -1,15 +1,11 @@
 import { db } from '@/lib/db';
 
 /**
- * All DB access for the taxonomy tree. No business logic.
- *
  * The contract only declares forward FKs (Level.tier, Pack.level) — there are
- * no inverse relations (Tier.levels, Level.packs) to `.include()` from the
- * parent side. Instead we fetch the three ordered flat lists and nest them
- * in memory, which is still pure data shaping (no domain rules).
+ * no inverse relations to `.include()` from the parent side, so the tree is
+ * built from three ordered flat lists nested in memory.
  */
 export const taxonomyRepository = {
-  /** Full tree, ordered for display: tiers → levels → packs. */
   async findTree() {
     const [tiers, levels, packs] = await Promise.all([
       db.orm.public.Tier.select('id', 'name', 'sortOrder')

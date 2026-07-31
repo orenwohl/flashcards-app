@@ -63,7 +63,11 @@ function SelectContent({
   sideOffset = 4,
   align = "center",
   alignOffset = 0,
-  alignItemWithTrigger = true,
+  // Upstream default (true) overlaps the popup so the selected item lines up
+  // with the trigger; near the top of a short page this can push the popup
+  // above the viewport with no collision fallback (clipped top edge). Plain
+  // anchor positioning below the trigger flips/collision-avoids normally.
+  alignItemWithTrigger = false,
   ...props
 }: SelectPrimitive.Popup.Props &
   Pick<

@@ -2,7 +2,6 @@ import { taxonomyRepository } from '@/repositories/taxonomy.repository';
 import type { TaxonomyDto } from '@/types/flashcards';
 
 export const taxonomyService = {
-  /** The full tier → level → pack tree, shaped for the selector UI. */
   async getTaxonomy(): Promise<TaxonomyDto> {
     const tiers = await taxonomyRepository.findTree();
     return {
